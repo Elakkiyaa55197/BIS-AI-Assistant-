@@ -1,0 +1,33 @@
+from app.models.entities import (
+    CertificationScheme,
+    ChatMessage,
+    Conversation,
+    Document,
+    DocumentChunk,
+    Feedback,
+    Laboratory,
+    Notification,
+    Product,
+    QueryHistory,
+    Standard,
+    StandardClause,
+    User,
+    UserProfile,
+)
+
+__all__ = [
+    "User",
+    "UserProfile",
+    "CertificationScheme",
+    "Standard",
+    "StandardClause",
+    "Product",
+    "Document",
+    "DocumentChunk",
+    "Laboratory",
+    "Notification",
+    "Conversation",
+    "ChatMessage",
+    "QueryHistory",
+    "Feedback",
+]
